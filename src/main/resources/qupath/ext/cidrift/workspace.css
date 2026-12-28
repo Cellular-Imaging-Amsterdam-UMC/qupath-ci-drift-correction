@@ -1,0 +1,86 @@
+.ci-drift {
+    -ci-drift-surface: derive(-fx-background, 4%);
+    -ci-drift-border: derive(-fx-background, -12%);
+    -ci-drift-accent: #176d64;
+    -fx-background-color: -fx-background;
+    -fx-font-size: 13px;
+}
+
+.ci-drift .drift-header {
+    -fx-background-color: -ci-drift-surface;
+    -fx-border-color: transparent transparent -ci-drift-border transparent;
+    -fx-padding: 10 12;
+}
+
+.ci-drift .drift-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.ci-drift .drift-context {
+    -fx-font-size: 12px;
+}
+
+.ci-drift .drift-body {
+    -fx-padding: 9 11;
+}
+
+.ci-drift.dialog-pane > .content {
+    -fx-padding: 0;
+}
+
+.ci-drift.dialog-pane > .content.drift-progress {
+    -fx-padding: 16 26 18;
+}
+
+.ci-drift .drift-scroll,
+.ci-drift .drift-scroll > .viewport {
+    -fx-background-color: -fx-background;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.ci-drift .drift-scroll > .scroll-bar:vertical {
+    -fx-pref-width: 17px;
+}
+
+.ci-drift .drift-scroll .thumb {
+    -fx-background-color: ladder(-fx-background, #82969b 49%, #687d83 51%);
+    -fx-background-insets: 1 2;
+    -fx-background-radius: 6px;
+}
+
+.ci-drift .drift-card {
+    -fx-background-color: -ci-drift-surface;
+    -fx-background-radius: 8px;
+    -fx-border-color: -ci-drift-border;
+    -fx-border-radius: 8px;
+    -fx-padding: 9 11 10;
+}
+
+.ci-drift .drift-card-heading {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.ci-drift.dialog-pane > .button-bar {
+    -fx-background-color: -ci-drift-surface;
+    -fx-border-color: -ci-drift-border transparent transparent transparent;
+}
+
+.ci-drift .drift-primary {
+    -fx-background-color: -ci-drift-accent;
+    -fx-background-radius: 6px;
+    -fx-padding: 6 12;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.ci-drift .drift-primary:hover {
+    -fx-background-color: #12584f;
+}
+
+.ci-drift .drift-primary:focused {
+    -fx-border-color: -fx-focus-color;
+    -fx-border-radius: 6px;
+}
